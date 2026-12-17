@@ -32,6 +32,22 @@ title: 首页
   <div class="project-grid">
     <div class="project-card">
       <div class="project-top">
+        <h3 class="project-name">OnePage PDF</h3>
+        <span class="project-tag">Obsidian 插件</span>
+      </div>
+      <p class="project-desc">
+        仿 iPhone Safari 整页体验的 Obsidian 单页长条 PDF 导出插件：不分页不切图、内置图片 100% 本地化，支持设置页多选文件/文件夹静默批量导出。
+      </p>
+      <div class="project-meta">
+        <span>v2.0.1 · TypeScript</span>
+        <a href="https://github.com/hfly2019/obsidian-onepage-pdf" target="_blank" rel="noopener" class="project-link">
+          查看仓库 →
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-top">
         <h3 class="project-name">Hotlink Downloader Enhanced</h3>
         <span class="project-tag">Obsidian 插件</span>
       </div>
