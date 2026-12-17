@@ -1,0 +1,18 @@
+{
+  "name": "onepage-pdf",
+  "version": "2.0.0",
+  "description": "Export Obsidian Markdown and clipped articles into continuous single-page iPhone-style PDFs with 100% localized images and batch folder/file export.",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --platform=node --external:obsidian --external:electron --format=cjs --target=node18 --outfile=main.js",
+    "dev": "esbuild src/main.ts --bundle --platform=node --external:obsidian --external:electron --format=cjs --target=node18 --outfile=main.js --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.5.0",
+    "typescript": "^5.6.0"
+  }
+}

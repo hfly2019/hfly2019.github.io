@@ -1,0 +1,9 @@
+{
+  "id": "onepage-pdf",
+  "name": "单页长条 PDF 导出",
+  "version": "2.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "将剪藏与笔记导出为仿 iPhone 浏览器体验的单页连续长条 PDF，内置图片 100% 本地化，支持设置页多选文件/文件夹批量导出并默认保存至同目录。",
+  "author": "Muse & Enhanced",
+  "isDesktopOnly": true
+}
