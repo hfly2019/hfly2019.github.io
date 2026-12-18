@@ -48,6 +48,22 @@ title: 首页
 
     <div class="project-card">
       <div class="project-top">
+        <h3 class="project-name">Batch PDF Export</h3>
+        <span class="project-tag">Obsidian 插件</span>
+      </div>
+      <p class="project-desc">
+        基于 Obsidian 原生 PDF 引擎的无弹窗静默批量导出插件：支持文件夹整包与多选导出、三种路径策略、增量跳过与进度取消控制。
+      </p>
+      <div class="project-meta">
+        <span>v1.3.0 · TypeScript</span>
+        <a href="https://github.com/hfly2019/obsidian-batch-pdf-export" target="_blank" rel="noopener" class="project-link">
+          查看仓库 →
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-top">
         <h3 class="project-name">Hotlink Downloader Enhanced</h3>
         <span class="project-tag">Obsidian 插件</span>
       </div>
